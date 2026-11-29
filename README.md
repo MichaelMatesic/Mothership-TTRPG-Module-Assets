@@ -1,1 +1,1 @@
-Assets created for Mothership TTRPG adventures.
+Assets created for Mothership TTRPG modules.
