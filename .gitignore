@@ -7,6 +7,11 @@ Module/
 # Another Bug Hunt
 Another Bug Hunt/
 
+# Continuity
+Continuity/Assets/CONTINUITY/DerivedDataCache/
+Continuity/Assets/CONTINUITY/Intermediate/
+Continuity/Assets/CONTINUITY/Saved/
+
 # Decagone
 Decagone/Assets/GM/Timer_files/
 
