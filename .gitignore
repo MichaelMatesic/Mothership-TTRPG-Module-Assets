@@ -8,9 +8,9 @@ Module/
 Another Bug Hunt/
 
 # Continuity
-Continuity/Assets/CONTINUITY/DerivedDataCache/
-Continuity/Assets/CONTINUITY/Intermediate/
-Continuity/Assets/CONTINUITY/Saved/
+Continuity/Assets/UnrealEngine5/DerivedDataCache/
+Continuity/Assets/UnrealEngine5/Intermediate/
+Continuity/Assets/UnrealEngine5/Saved/
 
 # Decagone
 Decagone/Assets/GM/Timer_files/
