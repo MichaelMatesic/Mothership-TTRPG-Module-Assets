@@ -1,0 +1,19 @@
+\newcommand{\EvidenceField}[4]{%
+  \textField[\ui{
+    border={invisible},
+    bgcolor={#1},
+    textcolor={#2},
+    value={#3},
+    fieldflags={readonly},
+    align={left}
+  }]{#4}{4.20in}{0.48in}%
+}
+
+\newcommand{\EvidenceCheckbox}[4]{%
+  \checkBox[
+    \W{1}\S{S}\BC{0.20 0.20 0.20}\BG{0.91 0.91 0.91}
+    \TU{Mark evidence as discovered}\DV{Off}
+    \A{\JS{setEvidenceState(this,"EV-BLACK-001",event.target.value!="Off");}}
+  ]{#1}{#2}{#3}{Yes}%
+  \hspace{0.08in}\textbf{#4}%
+}
