@@ -1,0 +1,154 @@
+{
+    "evidence": {
+        "_comment_black": "______________________________________________________________________________________________________________________________________BLACK",
+        "black": {
+            "habitation": {
+                "coats": {
+                    "entities": ["black"],
+                    "description": "Nine identical black lab coats hang in the closet, deliberately normal in appearance. One has been positioned to conceal a hidden compartment containing a handwritten notebook."
+                },
+                "event": {
+                    "entities": [],
+                    "description": ""
+                }
+            },
+            "workstation": {
+                "event": {
+                    "entities": [],
+                    "description": ""
+                }
+            }
+        },
+        "_comment_blue": "________________________________________________________________________________________________________________________________________BLUE",
+        "blue": {
+            "habitation": {
+                "coats": {
+                    "entities": ["blue"],
+                    "description": "Nine identical blue lab coats hang in the closet. They are impeccably clean, though repeated scrubbing has left the fabric badly faded."
+                },
+                "event": {
+                    "entities": [],
+                    "description": ""
+                }
+            },
+            "workstation": {
+                "event": {
+                    "entities": [],
+                    "description": ""
+                }
+            }
+        },
+        "_comment_cyan": "________________________________________________________________________________________________________________________________________CYAN",
+        "cyan": {
+            "habitation": {
+                "coats": {
+                    "entities": ["cyan"],
+                    "description": "Nine identical cyan lab coats hang in the closet."
+                },
+                "event": {
+                    "entities": [],
+                    "description": ""
+                }
+            },
+            "workstation": {
+                "event": {
+                    "entities": [],
+                    "description": ""
+                }
+            }
+        },
+        "_comment_green": "______________________________________________________________________________________________________________________________________GREEN",
+        "green": {
+            "habitation": {
+                "coats": {
+                    "entities": ["green"],
+                    "description": "Nine identical and recently cleaned green lab coats hang in the closet."
+                },
+                "reports": {
+                    "entities": ["cyan", "green", "magenta"],
+                    "description": "Three report drafts addressing operational concerns:\n- To Magenta regarding deteriorating radiation shielding in the reactor's maintenance shaft.\n- To Magenta regarding the discovery of a communications sniffer and Cyan's suspected involvement, indicating possible baseline deviancy.\n- To the Overseer regarding Magenta's failure to address known issues and prevent the current crisis."
+                }
+            },
+            "workstation": {
+                "entities": [],
+                "description": ""
+            }
+        },
+        "_comment_magenta": "__________________________________________________________________________________________________________________________________MAGENTA",
+        "magenta": {
+            "habitation": {
+                "coats": {
+                    "entities": ["magenta"],
+                    "description": "Nine identical magenta lab coats hang in the closet, freshly laundered and pressed to an immaculate, razor-sharp finish."
+                },
+                "event": {
+                    "entities": [],
+                    "description": ""
+                }
+            },
+            "workstation": {
+                "event": {
+                    "entities": [],
+                    "description": ""
+                }
+            }
+        },
+        "_comment_orange": "____________________________________________________________________________________________________________________________________ORANGE",
+        "orange": {
+            "habitation": {
+                "coats": {
+                    "entities": ["orange"],
+                    "description": "Ten identical orange lab coats hang in the closet, one for each day of the week. Despite the absence of dust, there is little indication as to when they were last worn."
+                },
+                "discontinuation": {
+                    "entities": ["black", "blue", "cyan", "green", "magenta", "orange", "red", "yellow"],
+                    "description": "A printed discontinuation notice from Helix Biotechnica, accompanied by an unfinished handwritten appeal. It begins with a measured defence of the medical officer lineage but grows increasingly personal and desperate, with several sentences trailing off and no compelling counterargument offered."
+                }
+            },
+            "workstation": {
+                "radiation": {
+                    "entities": ["cyan", "orange"],
+                    "description": "Radiology equipment and associated pharmeceuticals have been disturbed recently."
+                }
+            }
+        },
+        "_comment_red": "__________________________________________________________________________________________________________________________________________RED",
+        "red": {
+            "habitation": {
+                "coats": {
+                    "entities": ["red"],
+                    "description": "Nine identical red lab coats hang in the closet, each bearing bloodstains of varying size and freshness."
+                },
+                "event": {
+                    "entities": [],
+                    "description": ""
+                }
+            },
+            "workstation": {
+                "event": {
+                    "entities": [],
+                    "description": ""
+                }
+            }
+        },
+        "_comment_yellow": "____________________________________________________________________________________________________________________________________YELLOW",
+        "yellow": {
+            "habitation": {
+                "coats": {
+                    "entities": ["yellow"],
+                    "description": "Eight identical yellow lab coats hang in the closet. Few are free of grime."
+                },
+                "event": {
+                    "entities": [],
+                    "description": ""
+                }
+            },
+            "workstation": {
+                "event": {
+                    "entities": [],
+                    "description": ""
+                }
+            }
+        }
+    }
+}

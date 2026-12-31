@@ -1,5 +1,8 @@
-# Obsidian Configuration
+# Configuration Obsidian
 .obsidian/
+
+# Configuration Python
+.venv/
 
 # Modules
 Module/
